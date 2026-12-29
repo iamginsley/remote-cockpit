@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Remote Cockpit: Windows-Server und SSH auf dem Mac</title>
+  <meta name="description" content="Remote Cockpit verbindet deinen Mac mit Windows-Servern und SSH. Anmeldedaten liegen im Schlüsselbund, ein Klick genügt.">
+  <meta property="og:title" content="Remote Cockpit">
+  <meta property="og:description" content="Windows-Server und SSH in einem Fenster, auf dem Mac.">
+  <meta property="og:image" content="https://iamginsley.github.io/remote-cockpit/assets/icon-512.png">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf7f9">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#17141a">
+  <link rel="icon" href="assets/icon-64.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Hauptnavigation">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/icon-64.png" alt=""> Remote Cockpit</a>
+      <a class="button small" href="download.html">Laden</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <div class="wrap">
+        <h1>Alle Server in einem Fenster.</h1>
+        <p class="lead">Remote Cockpit öffnet Windows-Server und SSH-Terminals nebeneinander in Tabs. Ein Klick auf den Server, und du bist angemeldet.</p>
+        <div class="cta">
+          <a class="button" href="download.html">Für Mac laden</a>
+          <p class="note">Kostenlos, ab macOS 27.2, für Macs mit Apple Chip</p>
+        </div>
+        <figure class="shot">
+          <picture>
+            <source srcset="assets/start-dunkel.webp" media="(prefers-color-scheme: dark)">
+            <img src="assets/start-hell.webp" width="1280" height="820" alt="Startseite von Remote Cockpit mit Beispielservern. Links stehen Ordner und Server, oben die offenen Tabs, in der Mitte drei offene Sitzungen als Vorschau und darunter alle Server mit ihrer Antwortzeit.">
+          </picture>
+        </figure>
+      </div>
+    </header>
+
+    <section id="funktionen">
+      <div class="wrap">
+        <h2>Anmelden ohne Tippen</h2>
+        <p class="intro">Anmeldedaten legst du einmal an und weist sie einem Server oder einem ganzen Ordner zu. Die Passwörter liegen im Schlüsselbund deines Macs.</p>
+        <div class="features">
+          <div><h3>Windows in der App</h3><p>Der Desktop passt sich der Fenstergröße an. Zwischenablage und Ton gehen mit.</p></div>
+          <div><h3>Über einen Jumphost</h3><p>Server hinter einem Sprungserver öffnest du genauso, per RDP und per SSH.</p></div>
+          <div><h3>Verbindung weg?</h3><p>Nach einem Abbruch verbindet sich die Sitzung von selbst neu.</p></div>
+          <div><h3>Wer antwortet gerade?</h3><p>Du siehst schon vor dem Klick, ob ein Server erreichbar ist und wie schnell.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ssh">
+      <div class="wrap">
+        <h2>SSH ist gleich mit dabei</h2>
+        <p class="intro">Das Terminal nutzt das SSH von macOS, mit deinen Schlüsseln und deiner Konfiguration. Ein farbiger Punkt zeigt, ob du gerade in der Produktion oder in der Testumgebung bist.</p>
+        <figure class="shot">
+          <picture>
+            <source srcset="assets/ssh-dunkel.webp" media="(prefers-color-scheme: dark)">
+            <img src="assets/ssh-hell.webp" width="1280" height="820" loading="lazy" alt="Ein SSH-Terminal auf dem Beispielserver web01. Oben die Tabs von drei Sitzungen, web01 ist ausgewählt und trägt den roten Punkt für Produktion.">
+          </picture>
+        </figure>
+      </div>
+    </section>
+
+    <section id="fragen">
+      <div class="wrap">
+        <h2>Gut zu wissen</h2>
+        <details><summary>Wo liegen meine Passwörter?</summary><p>Im Schlüsselbund deines Macs. Remote Cockpit hat kein Konto und keinen eigenen Server, deine Verbindungen und Passwörter bleiben auf deinem Mac.</p></details>
+        <details><summary>Welche Anmeldung unterstützt Windows?</summary><p>Benutzername und Passwort über NTLM, auch mit Domäne. Kerberos und Remotedesktopgateways gehen noch nicht. Hat dein Unternehmen NTLM abgeschaltet, klappt die Anmeldung nicht.</p></details>
+        <details><summary>Wie bleibt die App aktuell?</summary><p>Remote Cockpit sucht alle paar Stunden nach einer neuen Version. Es installiert sie, wenn keine Sitzung offen ist und du gerade in einer anderen App arbeitest. Das kannst du abschalten und Updates über das Menü selbst starten.</p></details>
+        <details><summary>Läuft es auf Intel-Macs?</summary><p>Nein. Du brauchst einen Mac mit Apple Chip und macOS 27.2 oder neuer.</p></details>
+        <details><summary>Warum nicht im App Store?</summary><p>Remote Cockpit startet das SSH von macOS mit deinen Schlüsseln, das dürfen Apps aus dem App Store nicht. Die App ist mit einer Developer ID signiert und von Apple notarisiert.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Dominik Gintsberger</span>
+      <span><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a><a href="mailto:dominik.gintsberger@outlook.de">Kontakt</a></span>
+    </div>
+  </footer>
+</body>
+</html>
